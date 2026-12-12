@@ -9,6 +9,6 @@
 - **Tools & Design:** Git, VS Code, Eclipse, Figma, Inkscape, Canva
 
 #### 📫 Connect with me
-- **Email:** [ضع بريدك المهني هنا]
-- **LinkedIn:** [ضع رابط حسابك هنا]
+- **Email:** samitraifa08@gmail.com
+- **LinkedIn:** www.linkedin.com/in/sami-traifa-a9a174261
 
